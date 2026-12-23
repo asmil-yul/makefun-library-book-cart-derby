@@ -8,6 +8,7 @@
 //
 //   MAKEFUN_OUTPUT_DIR=out node main.ts   # hand in / self-check
 // Screenshots are real browser renders staged with ?shot=title|race|item|finish.
+// Fixer pass: live make.fun badges in README, rechecked hand-in output.
 
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
